@@ -1,0 +1,10 @@
+[project]
+name = "tracereplay"
+version = "0.1.0"
+description = "Replay failed HTTP traces from JSONL logs with capped retries."
+authors = [{ name = "Wyatt Bryant" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+tracereplay = "tracereplay:main"
